@@ -1,0 +1,11 @@
+{
+  "name": "jyoban-ng-dojo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "将棋の序盤で指してはいけない手を、1問1局面で覚える問題集アプリ",
+  "scripts": {
+    "test": "node tests/validate.js",
+    "start": "python3 -m http.server 8000"
+  },
+  "license": "MIT"
+}

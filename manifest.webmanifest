@@ -1,0 +1,15 @@
+{
+  "name": "序盤NG道場",
+  "short_name": "序盤NG道場",
+  "description": "将棋の序盤で指してはいけない手を、1問1局面で覚える問題集",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eeece8",
+  "theme_color": "#eeece8",
+  "lang": "ja",
+  "icons": [
+    { "src": "assets/icon/icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/icon/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
